@@ -73,7 +73,7 @@ async function scanWallets() {
 
     await sheets.spreadsheets.values.update({
       spreadsheetId: SPREADSHEET_ID,
-      range: `${SHEET_NAME}!A2:N${updatedRows + 1}`,
+      range: `${SHEET_NAME}!A2:N${rows.length + 1}`,
       valueInputOption: 'USER_ENTERED',
       requestBody: { values: rows },
     });
